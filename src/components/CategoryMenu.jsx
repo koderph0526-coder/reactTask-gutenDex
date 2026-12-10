@@ -3,6 +3,7 @@
 // that lets users sort the books by category
 
 import { useState, useEffect } from "react";
+import axios from "axios";
 
 export default function CategoryMenu() {
   const [category, setCategory] = useState([]);
@@ -17,9 +18,7 @@ export default function CategoryMenu() {
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const res = await fetch(
-          "https://gutendex.com/books?topic=bookeshelves}",
-        );
+        const res = await axios.get("https://gutendex.com/books}");
 
         if (!res.ok) {
           throw new Error(`HTTP error! status: ${res.status}`);
