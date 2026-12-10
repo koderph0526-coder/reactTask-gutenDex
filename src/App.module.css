@@ -3,6 +3,7 @@
   height: 3em;
 }
 
+/* Styling for the books cards that holds the data from each book */
 .bookCard {
   width: 15em;
 }
