@@ -1,9 +1,23 @@
 .navBar {
-  background-color: rgb(144, 198, 160);
+  background-color: #90c6a0; /*for size css, not actual color palette!*/
   height: 3em;
 }
 
 /* Styling for the books cards that holds the data from each book */
 .bookCard {
-  width: 15em;
+  width: 16em;
+  padding: 1em;
+  margin: 1em;
+  background-color: cadetblue; /*for size css, not actual color palette!*/
+}
+
+.bookSummary {
+  padding: 0.3em;
+}
+
+/* temp css, need to put this in a separate tag! */
+.bookGrid {
+  margin: 6em;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
 }

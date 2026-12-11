@@ -13,7 +13,7 @@ export default function BooksCards({ bookData }) {
         </h3>
         <img src={bookData.formats["image/jpeg"]} alt="Book cover Image" />{" "}
         {/* !NS -> we're using the [" "] format here because the dataset we're fetching from uses / in their setup. */}
-        <p className="bookSummary">{bookData.summaries[0]}</p>
+        <p className={styles.bookSummary}>{bookData.summaries[0]}</p>
       </div>
     </>
   );

@@ -34,7 +34,7 @@ function App() {
     <>
       {/* <Header /> */}
       {/* <CategoryMenu /> */}
-      <div>
+      <div className={styles.bookGrid}>
         {data?.map((book) => (
           <BooksCards key={book.id} bookData={book}>
             {/* It'll send the data with bookData param here, but keep it empty! */}

@@ -8,6 +8,8 @@ Canvas Link (Source of assigmnet txt):
 
 ## My thoughts and ideas:
 
+NOTE: Here's currently a lot of mess, the files, the code, the comments, it all needs tidying up. While I figure things out it'll sadly be a bit of chaos, but I'll clean it up as I go and have a good session to remove everything that's not needed once it's all up and running.
+
 Documentation on API link "https://gutendex.com/"
 
 Pretty straightforward assignment, with a challenge of our freshly learned knowledge and a good way to put our knowledge to use!
