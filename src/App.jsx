@@ -32,8 +32,9 @@ function App() {
 
   return (
     <>
-      {/* <Header /> */}
+      {/* <Header /> -> NO? How bout I just make the header/menu be the layout of the landing page? Can I make the default routing be  what's below as "home"? */}
       {/* <CategoryMenu /> */}
+
       <div className={styles.bookGrid}>
         {data?.map((book) => (
           <BooksCards key={book.id} bookData={book}>
