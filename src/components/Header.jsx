@@ -2,6 +2,7 @@
 // Books logo?
 // Search bar: input field + search button that initiates the search of matching books/titles/genres
 import { useState, useEffect, useRef } from "react";
+import SearchFilter from "./SearchFilter";
 // import styles from "App.modules.css";
 // import style here when made!
 
@@ -19,7 +20,12 @@ export default function Header() {
   //   };
   // });
 
-  return <>{/* <div className={styles.navBar}></div> */}</>;
+  return (
+    <>
+      {/* <div className={styles.navBar}></div> */}
+      <SearchFilter />
+    </>
+  );
 }
 
 // notes
