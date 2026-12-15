@@ -12,7 +12,7 @@ const BookRouter = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       //The line below is not correct, it's simply to remind myself to add the category and that it will likely need different endpoints for each category
-      { path: "/category/?{categoryName}", element: <CategoryOutput /> },
+      { path: "/category/?[categoryName]", element: <CategoryOutput /> },
       //   {path: "/chosen-category", element: <CategoryOutput /> } Might be an alternative, the path name could be "category-result"
       {path: "/favorites", element: <FavTab/>}
       //Add every other path here -> Between home and the 404 page

@@ -3,6 +3,8 @@
 // Search bar: input field + search button that initiates the search of matching books/titles/genres
 import { useState, useEffect, useRef } from "react";
 import SearchFilter from "./SearchFilter";
+import CategoryMenu from "./CategoryMenu";
+import FavTab from "../pages/FavTab";
 // import styles from "App.modules.css";
 // import style here when made!
 
@@ -23,6 +25,16 @@ export default function Header() {
   return (
     <>
       {/* <div className={styles.navBar}></div> */}
+      <div>
+        <CategoryMenu />
+        <h1>What books are you looking for today?</h1>
+        <button>
+          <a /*fav shortcut icon, onclick? */>
+            {" "}
+            <FavTab />
+          </a>
+        </button>
+      </div>
       <SearchFilter />
     </>
   );
