@@ -11,10 +11,10 @@ const BookRouter = createBrowserRouter([
     element: <App />,
     children: [
       { index: true, element: <Home /> },
-      //The line below is not correct, it's simply to remind myself to add the category and that it will likely need different endpoints for each category
-      { path: "/category/?[categoryName]", element: <CategoryOutput /> },
+      //The line below is not correct, it's simply to remind myself to add the category and that it will likely need different endpoints, for each category, written as /category/[genre]?
+      { path: "/categorymatch", element: <CategoryOutput /> },
       //   {path: "/chosen-category", element: <CategoryOutput /> } Might be an alternative, the path name could be "category-result"
-      {path: "/favorites", element: <FavTab/>}
+      { path: "/favorites", element: <FavTab /> },
       //Add every other path here -> Between home and the 404 page
       { path: "*", element: <NotFound404 /> },
     ],

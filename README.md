@@ -1,6 +1,6 @@
 # React Assigment 4: Gutendex
 
-Due: **_5.11.26_** by 11.59 pm
+Due: **_18.12.26_** by 11.59 pm (Originally due **_5.11.26_**)
 Canvas Link (Source of assigmnet txt):
 "https://jobloop.instructure.com/courses/557/assignments/11974"
 
@@ -16,19 +16,29 @@ Pretty straightforward assignment, with a challenge of our freshly learned knowl
 It is however a bit of things to get done:
 
 - CleanUp install template and prep folders and base files. [x]
-- As far as I can gleam from the assignment text this need to be brokenm down into smaller components to have a more readable, easy to manuover and edit set up. I will need to split it into different parts and while it may be backwards I want to start with the one that fetches the data from the API after I've read the documentation which to my joy seems to be a well written and thorough one! []
+- Break the assignment into smaller and fitting task chain, create a step by step! []
 - The different components and possibly context(by that i mean it will be available in the folder named context) files:
-  - Header(searchbar) []
-  - searchbar component -> Input field [], button to fetch maching result (function) []
-  - dropdown (categories) component (that fetches maching category) []
+  - Header(searchbar/Navbar) []
+  - Default Home page as landing page, thuis loads most read books(?) []
+  - Searchbar/filter component -> Input field [], button to fetch maching result (function) []
+  - Category Output(page) that displays what is fetched via a function in CategoryMenu(component) []
+  - Dropdown (tied to CategoryMenu) component (that fetches maching category data) [] (?)
+  - Favorite page and fav button []
+  - Books details page and book cards. Page to display the full details from the book(backlog task to add after everything else), BookCards is a must as I need to display the required information about any book and it's information which is fetched from the API according to the assigment requirements.
+  - Dynamic and responsive design = make it compatible for desktop, tablet and phone []
+  - (Backlog task!) Add a 404 "page" that displays "Not found" if a user attempt searching for something that has no match. []
+
+  - Fix Routing, ReadMe and .gitignore! []
 
 - ! NOTE: study up on routing in react, as it will be needed to fetch the detail pages for each book. []
   - The book pages will need a reusable layout, I'm thinking breaking into a smaller component set could be smart, but I think it could also be fetched with jsx syntaxes in one file, with as much dynamic and flexible code as possible.
 
 - **Proof of concept** - making the baseline that I can build on later:
-  - ! Note that I will be leaving comments in a lot of the files, components and contexts to be able to continue building on this and expand the page beyond proof of concept, please excute this as it will probably look a little messy, but they are left there for a good reason.
+  - ! Note that I will be leaving comments in a lot of the files, components and contexts to be able to continue building on this and expand the page beyond proof of concept, please excuse this as it will probably look a little messy, but they are left there for a good reason.
   - Build the needed components for the baseline, make most things beyond the bookDetail page be dropdown or pop ups on the same page. []
   - Might need to make a seperate component to be able to fetch different sets of data in one place and then store those data sets in easier to use variables, so that I can call the fetch of specific obj from the api without having to write the code for each need in each file.
+
+  ***
 
 # Assigment text:
 
