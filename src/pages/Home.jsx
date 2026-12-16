@@ -1,3 +1,5 @@
+import { useState, useEffect } from "react";
+import styles from "./home.module.css";
 export default function Home() {
   //Api fetch of dataset
   const [data, setData] = useState([]);

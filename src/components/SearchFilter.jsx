@@ -18,8 +18,8 @@ export default function SearchFilter() {
   const [query, setQuery] = useState("");
 
   //Filtering through the input, ensuring its case insensitive
-  const filterBooks = bookCards.filter((book) =>
-    book.toLowerCase().includes(query.toLowerCase),
-  );
+  // const filterBooks = bookCards.filter((book) =>
+  //   book.toLowerCase().includes(query.toLowerCase),
+  // );
   return <></>;
 }
